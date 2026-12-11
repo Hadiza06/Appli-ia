@@ -11,6 +11,3 @@ docker compose exec ollama ollama pull llama3.2:1b
 
 Ouvrir http://localhost:8501 dans un navigateur.
 
-## Compte-rendu
-
-Le compte-rendu du TP est disponible dans [rapport/TP_IA_docker_HamidouBa.pdf](rapport/TP_IA_docker_Hadiza_Hamidou_Ba.pdf).
